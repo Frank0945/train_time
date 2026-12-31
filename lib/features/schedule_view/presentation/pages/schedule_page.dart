@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:train_time/core/utils/formatters.dart';
 import 'package:train_time/features/schedule_view/domain/entities/train/train_request.dart';

@@ -1,6 +1,6 @@
 import 'package:android_id/android_id.dart';
 import 'package:dio/dio.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:train_time/core/constants/constants.dart';
 
 Future<void> recordQuerySchedule(

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 import 'package:train_time/features/schedule_view/presentation/pages/schedule_page.dart';
 import 'package:train_time/features/schedule_view/presentation/pages/train_details_page.dart';

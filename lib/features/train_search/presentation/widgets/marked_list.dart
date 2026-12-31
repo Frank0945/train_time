@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:train_time/features/train_search/domain/enums/station_type.dart';
 import 'package:train_time/features/train_search/presentation/blocs/marker/marker_bloc.dart';

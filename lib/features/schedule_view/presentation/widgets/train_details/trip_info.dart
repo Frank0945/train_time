@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:train_time/features/schedule_view/domain/services/train_service.dart';
 
 final wrapMargin = EdgeInsets.only(right: 6, bottom: 6);

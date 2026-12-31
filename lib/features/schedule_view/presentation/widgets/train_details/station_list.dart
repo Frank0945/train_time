@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:train_time/features/schedule_view/domain/entities/train_details/train_details_entity.dart';
 
 class StationList extends StatelessWidget {

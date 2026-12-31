@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:train_time/features/train_search/domain/enums/station_type.dart';
 
 abstract class SelectedEvent {}

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const themeModeMap = {
   ThemeMode.system: "使用裝置主題",
@@ -7,39 +7,47 @@ const themeModeMap = {
 };
 
 class ThemeSetting extends StatelessWidget {
-  final Function(ThemeMode) onChanged;
+  final ValueChanged<ThemeMode> onChanged;
   final ThemeMode themeMode;
-  const ThemeSetting(
-      {super.key, required this.onChanged, required this.themeMode});
+
+  const ThemeSetting({
+    super.key,
+    required this.onChanged,
+    required this.themeMode,
+  });
 
   @override
   Widget build(BuildContext context) {
     void onTap() {
       showDialog(
         context: context,
-        builder: (_) {
+        builder: (dialogContext) {
           return AlertDialog(
-            title: Text("主題設定"),
-            content: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: themeModeMap.keys
-                  .map(
-                    (key) => RadioListTile(
-                      title: Text(themeModeMap[key]!),
-                      value: key,
-                      groupValue: themeMode,
-                      onChanged: (value) {
-                        if (value != null) onChanged(value);
-                        Navigator.pop(context);
-                      },
-                    ),
-                  )
-                  .toList(),
+            title: const Text("主題設定"),
+            content: RadioGroup<ThemeMode>(
+              groupValue: themeMode,
+              onChanged: (value) {
+                if (value != null) {
+                  onChanged(value);
+                }
+                Navigator.pop(dialogContext);
+              },
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: themeModeMap.entries
+                    .map(
+                      (entry) => RadioListTile<ThemeMode>(
+                        title: Text(entry.value),
+                        value: entry.key,
+                      ),
+                    )
+                    .toList(),
+              ),
             ),
             actions: [
               TextButton(
-                onPressed: () => Navigator.pop(context),
-                child: Text("取消"),
+                onPressed: () => Navigator.pop(dialogContext),
+                child: const Text("取消"),
               ),
             ],
           );
@@ -51,7 +59,7 @@ class ThemeSetting extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Padding(
-          padding: EdgeInsets.only(left: 12, top: 0, bottom: 8),
+          padding: const EdgeInsets.only(left: 12, bottom: 8),
           child: Text(
             "主題",
             style: TextStyle(
@@ -61,12 +69,8 @@ class ThemeSetting extends StatelessWidget {
         ),
         ListTile(
           onTap: onTap,
-          title: Text(
-            "主題設定",
-          ),
-          subtitle: Text(
-            "依偏好選擇深色或淺色主題",
-          ),
+          title: const Text("主題設定"),
+          subtitle: const Text("依偏好選擇深色或淺色主題"),
         ),
       ],
     );
