@@ -1,7 +1,7 @@
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 
 class Constants {
-  static const String baseUrl = "https://www.railway.gov.tw";
+  static const String baseUrl = "https://tip.trc.com.tw";
 
   static const String queryByTimeUrl =
       "$baseUrl/tra-tip-web/tip/tip001/tip112/querybytime";
