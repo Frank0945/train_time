@@ -130,6 +130,10 @@
                 "stationId": "7360"
             },
             {
+                "station": "八斗子",
+                "stationId": "7362"
+            },
+            {
                 "station": "四腳亭",
                 "stationId": "7380"
             }
@@ -172,6 +176,10 @@
             {
                 "station": "中壢",
                 "stationId": "1100"
+            },
+            {
+                "station": "平鎮",
+                "stationId": "1105"
             },
             {
                 "station": "埔心",
